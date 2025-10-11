@@ -7,7 +7,7 @@
 
 </div>
 
-## 📌Introduction
+## 📌 Introduction
 This is the official implementation of *Spatial Intelligence as a Prior: A Two-Stage Framework for Multimodal Forgery Detection and Grounding*. We propose a novel pseudo-label guided paradigm for multimodal manipulation detection, namely **P**seudo **L**abel Guided **M**ultimodal **M**anipulation **D**etection (PMMD).
 
 Different from existing methods that treat detection and localization as loosely coupled tasks, PMMD establishes a unified framework where high-quality manipulation localization pseudo labels act as spatial priors to systematically enhance both visual grounding and cross-modal reasoning.
@@ -24,13 +24,13 @@ The framework of the proposed PMMD model:
 
 This implementation is written by Bingwen Hu and Jun Zhou at Anhui University of Technology.
 
-## 🛠️Prerequisites
+## 🛠️ Prerequisites
 - Python 3.8 or above
 - Pytorch 1.12
 - CUDA 11.6 or above
 
 
-## 📦Installation
+## 📦 Installation
 
 ### Clone the Repository
 ```
@@ -53,7 +53,7 @@ conda install -c conda-forge ruamel_yaml
 ### Prepare data
 For dataset preparation, please refer to the detailed instructions in:  
 👉 [MultiModal-DeepFake (by rshaojimmy)](https://github.com/rshaojimmy/MultiModal-DeepFake)
-👉[SAMM-RamDG-CAP](https://github.com/shen8424/SAMM-RamDG-CAP)
+👉 [SAMM-RamDG-CAP](https://github.com/shen8424/SAMM-RamDG-CAP)
 
 
 
