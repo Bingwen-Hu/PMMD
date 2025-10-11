@@ -1,6 +1,7 @@
 <div align="center">
 
 # Spatial Intelligence as a Prior: A Two-Stage Framework for Multimodal Forgery Detection and Grounding
+Bingwen Hu, Jun Zhou, Yaxiong Wang, Zhedong Zheng, Aming Wu, and Yi Yang
 <br>
 
 <img src='./figs/motivation.png' width='90%'>
